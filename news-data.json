@@ -1,5 +1,68 @@
 [
   {
+    "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
+    "summary": "",
+    "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
+    "published": "Mon, 21 Dec 2026 13:59:30 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
+    "summary": "",
+    "link": "https://www.coindesk.com/tech/2026/12/21/ethereum-plans-to-suspend-security-penalty-over-quantum-attack-concerns",
+    "published": "Mon, 21 Dec 2026 12:49:28 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/coinbase-ceo-says-crypto-s-speculative-token-era-is-over-industry-leaders-largely-agree",
+    "published": "Mon, 21 Dec 2026 12:02:08 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-heading-for-its-first-ever-back-to-back-annual-loss",
+    "published": "Mon, 21 Dec 2026 10:02:30 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-is-again-struggling-to-join-the-wall-street-recovery-here-s-why",
+    "published": "Mon, 21 Dec 2026 09:18:10 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
+    "summary": "",
+    "link": "https://www.coindesk.com/tech/2026/12/21/openai-shuts-down-experimental-ai-after-agents-hold-wedding-train-a-daughter",
+    "published": "Mon, 21 Dec 2026 08:45:08 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
+    "published": "Mon, 21 Dec 2026 05:56:45 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+    "summary": "",
+    "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
+    "published": "Mon, 21 Dec 2026 05:34:26 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
+    "published": "Mon, 21 Dec 2026 05:16:41 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
     "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
     "summary": "",
     "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
@@ -7,136 +70,73 @@
     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
   },
   {
-    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-    "summary": "",
-    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-    "published": "Sun, 20 Dec 2026 22:21:27 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
-    "summary": "",
-    "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-    "published": "Sat, 19 Dec 2026 15:00:00 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Tether says it can put more money behind USDT after risky bitcoin, gold bets revive scrutiny",
-    "summary": "",
-    "link": "https://www.coindesk.com/business/2026/12/19/tether-says-it-can-put-more-money-behind-usdt-after-risky-bitcoin-gold-bets-revive-scrutiny",
-    "published": "Sat, 19 Dec 2026 13:00:00 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Bitcoin tops $47,000 after 6% jump as crypto rally wipes out $313 millon in BTC, ETH shorts",
-    "summary": "",
-    "link": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
-    "published": "Sat, 19 Dec 2026 12:39:00 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
-    "summary": "",
-    "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
-    "published": "Fri, 18 Dec 2026 23:42:28 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Bullish, Equiniti plan to make traditional stocks convertible into digital shares around the clock",
-    "summary": "",
-    "link": "https://www.coindesk.com/tokenization/2026/12/18/bullish-equiniti-get-sec-no-action-relief-to-bridge-traditional-and-digital-shares",
-    "published": "Fri, 18 Dec 2026 19:09:13 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Coinbase taps former Deribit CEO Luuk Strijers to lead exchange business in reorganization",
-    "summary": "",
-    "link": "https://www.coindesk.com/business/2026/12/18/coinbase-taps-former-deribit-ceo-luuk-strijers-to-lead-exchange-business-in-reorganization",
-    "published": "Fri, 18 Dec 2026 19:02:37 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Bitcoin’s year in summary: More pain, less gain",
-    "summary": "",
-    "link": "https://www.coindesk.com/daybook-us/2026/12/18/bitcoin-s-year-in-summary-more-pain-less-gain",
-    "published": "Fri, 18 Dec 2026 12:22:40 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Live updates: Bitcoin pulls off worst levels as stocks move higher",
-    "summary": "",
-    "link": "https://www.coindesk.com/tech/2026/12/18/live-updates-bitcoin-slips-to-usd44-000-as-tech-stocks-hold-most-of-thursday-s-gains",
-    "published": "Fri, 18 Dec 2026 10:37:46 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Microsoft CEO warns AI risks tipping the scales in favor of hackers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg\" /></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>",
-    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 01:32:03 +0000",
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Aptos community approves post-quantum signatures with 100% support\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg\" /></p><p>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</p>",
+    "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 13:51:00 +0000",
     "source": "Cointelegraph.com News"
   },
   {
-    "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png\" /></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry now fighting for its very existence. Hodler’s Digest 2026 year in review.</p>",
-    "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 19:00:00 +0000",
+    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg\" /></p><p>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</p>",
+    "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 13:28:07 +0000",
     "source": "Cointelegraph.com News"
   },
   {
-    "title": "How the fight against financial crime is helping criminals",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"How the fight against financial crime is helping criminals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg\" /></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they’re addressing that risk.</p>",
-    "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 14:00:00 +0000",
+    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg\" /></p><p>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</p>",
+    "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 12:53:55 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase, Kakao Pay partner on Korean won stablecoin business\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png\" /></p><p>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</p>",
+    "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 12:14:52 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "US Senate confirms four new SEC, CFTC commissioners",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Senate confirms four new SEC, CFTC commissioners\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg\" /></p><p>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.</p>",
+    "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 10:32:11 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Late Ondo founder’s mother wins key ruling in battle for control: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg\" /></p><p>A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</p>",
+    "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 10:22:30 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin slips below $46k after $900M in weekly ETF outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg\" /></p><p>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</p>",
+    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 10:08:20 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitget secures MiCA license in Austria, eyes European expansion\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg\" /></p><p>Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.</p>",
+    "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 09:00:00 +0000",
     "source": "Cointelegraph.com News"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 12:15:00 +0000",
+    "published": "Mon, 21 Dec 2026 06:00:00 +0000",
     "source": "Cointelegraph.com News"
   },
   {
-    "title": "Microsoft accelerates post-quantum encryption development: Reuters",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Microsoft accelerates post-quantum encryption development: Reuters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9MGVTKWD4GF9XVJX6W1ZSY/where-can-you-acquire-master-degree-in-crypto2.jpg\" /></p><p>Microsoft ​will advance its transition ​to hybrid cryptography to end-2027 from 2029.</p>",
-    "link": "https://cointelegraph.com/news/microsoft-speeds-up-post-quantum-encryption-overhaul-reuters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 11:53:00 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum wallets should be quantum-safe without moving funds in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg\" /></p><p>Developers have scheduled two upgrades for the Hegótá fork next year</p>",
-    "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 09:05:00 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Korean crypto investors feeling quantum anxiety as they near retirement: Report",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Korean crypto investors feeling quantum anxiety as they near retirement: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA96CT5JH6P1DWGR5YGPN86Z/hi-why-south-korea-is-struggling-to-decide-who-can-issue-stablecoins-variant.jpg\" /></p><p>Investors 40 and above make up about 80 percent of crypto holdings in Korea.</p>",
-    "link": "https://cointelegraph.com/news/korean-investors-feeling-quantum-anxiety-as-they-near-retirement-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Sun, 20 Dec 2026 07:43:00 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Binance restricts KuCoin transactions following EU sanctions",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance restricts KuCoin transactions following EU sanctions\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA57STP125225TBXJXC4REPA/hi-kucoin-ban-austria.png\" /></p><p>The crypto exchange warned that attempted transactions involving sanctioned entities could trigger compliance reviews and wallet restrictions.</p>",
-    "link": "https://cointelegraph.com/news/binance-restricts-kucoin-transactions-following-eu-sanctions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 22:05:48 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png\" /></p><p>The decentralized AI network says it has secured its core infrastructure against quantum threats without requiring TAO holders to migrate their wallets.</p>",
-    "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 21:31:21 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Texas adopts new power grid fees for Bitcoin miners, AI data centers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg\" /></p><p>The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.</p>",
-    "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 21:09:22 +0000",
+    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg\" /></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>",
+    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 03:52:03 +0000",
     "source": "Cointelegraph.com News"
   }
 ]
