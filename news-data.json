@@ -1,5 +1,19 @@
 [
   {
+    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
+    "published": "Mon, 21 Dec 2026 00:22:02 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "summary": "",
+    "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+    "published": "Sun, 20 Dec 2026 22:21:27 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
     "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
     "summary": "",
     "link": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
@@ -56,18 +70,11 @@
     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
   },
   {
-    "title": "Bank of Japan lifts rates to 31-year high as global tightening picks up",
-    "summary": "",
-    "link": "https://www.coindesk.com/markets/2026/12/18/bank-of-japan-lift-rates-to-31-year-high-as-global-tightening-continues-bitcoin-barely-budges",
-    "published": "Fri, 18 Dec 2026 07:52:10 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Bitcoin developers pitch 'Waystone' to guard against quantum computers",
-    "summary": "",
-    "link": "https://www.coindesk.com/tech/2026/12/18/bitcoin-developers-pitch-waystone-to-guard-against-quantum-computers",
-    "published": "Fri, 18 Dec 2026 05:30:56 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Microsoft CEO warns AI risks tipping the scales in favor of hackers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAB3JJCYZ9A2VKXVJCJEGCNQ/hi-what-is-ai-governance-microsoft.jpg\" /></p><p>Satya Nadella warned that businesses could be forced to spend more on cybersecurity every time an AI lab releases a more powerful model. </p>",
+    "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 01:32:03 +0000",
+    "source": "Cointelegraph.com News"
   },
   {
     "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
@@ -130,13 +137,6 @@
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Texas adopts new power grid fees for Bitcoin miners, AI data centers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg\" /></p><p>The rules could drive up electricity costs for large power users, despite opposition from the Trump family-backed mining company American Bitcoin.</p>",
     "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Fri, 18 Dec 2026 21:09:22 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French Parliament passes 2027 budget without stablecoin swap tax\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg\" /></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-custodied holdings exceed 50,000 euros.</p>",
-    "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Fri, 18 Dec 2026 20:49:01 +0000",
     "source": "Cointelegraph.com News"
   }
 ]
