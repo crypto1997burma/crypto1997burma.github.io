@@ -1,5 +1,26 @@
 [
   {
+    "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
+    "summary": "",
+    "link": "https://www.coindesk.com/policy/2026/12/21/prediction-markets-get-first-u-s-policy-bill-from-congress-and-it-s-a-death-bet-ban",
+    "published": "Mon, 21 Dec 2026 20:52:58 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
+    "summary": "",
+    "link": "https://www.coindesk.com/business/2026/12/21/sec-scraps-20-year-old-wall-street-stock-trading-rule-opening-door-to-blockchain-markets",
+    "published": "Mon, 21 Dec 2026 20:34:32 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
+    "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+    "summary": "",
+    "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+    "published": "Mon, 21 Dec 2026 16:45:59 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
     "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
     "summary": "",
     "link": "https://www.coindesk.com/tech/2026/12/21/bitcoin-developers-propose-new-ways-to-protect-btc-without-retiring-existing-security",
@@ -49,94 +70,73 @@
     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
   },
   {
-    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
-    "summary": "",
-    "link": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-    "published": "Mon, 21 Dec 2026 05:34:26 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
-    "summary": "",
-    "link": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-    "published": "Mon, 21 Dec 2026 05:16:41 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-    "summary": "",
-    "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-    "published": "Mon, 21 Dec 2026 00:22:02 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-  },
-  {
-    "title": "Aptos community approves post-quantum signatures with 100% support",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Aptos community approves post-quantum signatures with 100% support\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg\" /></p><p>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</p>",
-    "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 13:51:00 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M65N18RTP4EB58E1CCHH5C3R/earnings-calls-strategy-saylor-phong-le.jpg\" /></p><p>Strategy bought 500 Bitcoin in each of the previous two weeks before increasing purchases to 1,500 BTC and spending $328.3 million on preferred share buybacks.</p>",
-    "link": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 13:28:07 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC72TXPR5FP43J8N3T016QN/hi-hong-kong-continues-taking-regulatory-action-hopes-to-become-international-blockchain-hub2.jpg\" /></p><p>The move follows multiple cyberattacks that caused client asset losses at licensed crypto brokers over the past year.</p>",
-    "link": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 12:53:55 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase, Kakao Pay partner on Korean won stablecoin business\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC5H1BVAFS68NTXYTPAVKYM/3333.png\" /></p><p>Coinbase and South Korean fintech company Kakao Pay are exploring a won-backed stablecoin and ways to expand its reach in global markets.</p>",
-    "link": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 12:14:52 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "US Senate confirms four new SEC, CFTC commissioners",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Senate confirms four new SEC, CFTC commissioners\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAC1TDWV2NV6KZ3D60FSTWR9/hi-better-know-a-crypto-candidate2.jpg\" /></p><p>The US Senate confirmed four new appointments to the SEC and CFTC, ending a period when CFTC Chairman Michael Selig was the agency’s sole sitting commissioner.</p>",
-    "link": "https://cointelegraph.com/news/us-senate-confirms-sec-cftc-commissioners-crypto-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 10:32:11 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Late Ondo founder’s mother wins key ruling in battle for control: Report",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Late Ondo founder’s mother wins key ruling in battle for control: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABZ4N1TJ1YDK484RK0PT7DV/judge-law-court3.jpg\" /></p><p>A Delaware court upheld Kathleen Allman’s appointment of herself as Ondo Finance CEO, but Ian De Bode remains acting CEO under an earlier court order.</p>",
-    "link": "https://cointelegraph.com/news/ondo-founder-mother-win-battle-control?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 10:22:30 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Bitcoin slips below $46k after $900M in weekly ETF outflows",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin slips below $46k after $900M in weekly ETF outflows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4YSG3DXFXJ6NSHP3JM0EBPS/stocks.jpg\" /></p><p>Ether ETFs ended an 11-week outflow streak, while investors await US inflation data and a $9.5 billion Bitcoin options expiry on Christmas Day.</p>",
-    "link": "https://cointelegraph.com/markets/bitcoin-slips-46k-900m-weekly-etf-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 10:08:20 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Bitget secures MiCA license in Austria, eyes European expansion",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitget secures MiCA license in Austria, eyes European expansion\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABSJ91A6GJW278BBYXTJVWE/bitget-logo-on-box.jpeg\" /></p><p>Bitget has secured Austrian regulatory approval and plans to roll out crypto trading services across the European Economic Area once it completes regulatory passporting.</p>",
-    "link": "https://cointelegraph.com/news/bitget-mica-austria-european-expansion?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 09:00:00 +0000",
+    "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bank cyber incidents double in Europe as ECB flags AI, crypto risks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png\" /></p><p>An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedicated EU cybersecurity authority.</p>",
+    "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 23:08:15 +0000",
     "source": "Cointelegraph.com News"
   },
   {
     "title": "Here’s what happened in crypto today",
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-covers-110589-what-happened-in-crypto-today.jpg\" /></p><p>Need to know what happened in crypto today? Here is the latest news on daily trends and events impacting Bitcoin price, blockchain, DeFi, Web3 and crypto regulation.</p>",
     "link": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 06:00:00 +0000",
+    "published": "Mon, 21 Dec 2026 22:20:25 +0000",
     "source": "Cointelegraph.com News"
   },
   {
-    "title": "Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Michael Saylor sees ‘no case’ for forcing Bitcoin holders to migrate\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MABBKBF9H4R4XBVJ5CJ4KM9K/hi-bitcoin-supply-michael-saylor-4.jpg\" /></p><p>Saylor said a quantum attack on Bitcoin is far enough away that Bitcoiners would have plenty of time to move funds voluntarily. </p>",
-    "link": "https://cointelegraph.com/news/michael-saylor-sees-no-case-for-forcing-bitcoin-holders-to-migrate?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Mon, 21 Dec 2026 03:52:03 +0000",
+    "title": "US Congress passes bill to ban prediction market bets on war, death",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Congress passes bill to ban prediction market bets on war, death\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png\" /></p><p>The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups warn it could undermine state and tribal authority over sports betting.</p>",
+    "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 21:40:33 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "AI models cast doubt on agentic payments gaining traction in 2027",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI models cast doubt on agentic payments gaining traction in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD2HP0RZHGNWBGX3AA4NN1R/hi-how-to-utilize-ai-agents-in-decentralized-finance-defi-platforms-1.jpg\" /></p><p>Research from HashKey and Hong Kong academics points to uncertainty over business demand, recurring usage and cost savings from autonomous payments.</p>",
+    "link": "https://cointelegraph.com/news/ai-models-cast-doubt-agentic-payments-traction-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 21:00:29 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"JPMorgan extends blockchain deposit services to Japanese lenders: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACZADGA32TZMZ0B1GED23KR/japanese-flag-edit.png\" /></p><p>The move broadens access to Kinexys in Japan, where JPMorgan has previously offered blockchain-based payments to corporate clients.</p>",
+    "link": "https://cointelegraph.com/news/jpmorgan-extends-blockchain-deposit-services-japanese-lenders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 20:38:35 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BlackRock, VanEck funds rank highest in Solana token risk assessment\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACSHJFDVRYBHBTFJS867YJJ/ethereum-sign-removed.jpeg\" /></p><p>All 12 tokenized funds received ratings of BBB+ or higher under a framework assessing the financial, technological and operational risks of tokenization.</p>",
+    "link": "https://cointelegraph.com/news/blackrock-vaneck-funds-rank-highest-solana-token-risk-assessment?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 19:25:26 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitmine reaches 5% of Ether supply despite $11B in paper losses\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACTJRXCKP8VF41FCJQKE949/hi-how-to-buy-ethereum-with-bitmine.png\" /></p><p>Bitmine has extended its Ether buying streak to 76 consecutive weeks, undeterred by a more than 40% decline in the ETH’s price since June 2025.</p>",
+    "link": "https://cointelegraph.com/news/bitmine-reaches-5-ether-supply-despite-11b-paper-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 18:26:41 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin falls toward $45K as Iran vows to break US naval blockade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg\" /></p><p>Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while investors price in another US interest rate hike in January.</p>",
+    "link": "https://cointelegraph.com/markets/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 17:42:56 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"TAC bridge suffers 3rd security breach of 2026 as token plunges 88%\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png\" /></p><p>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after the project pledged to strengthen its security measures.</p>",
+    "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 16:48:15 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Aptos community approves post-quantum signatures with 100% support\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBZ8RQM8THQV2SDD7YEC0W/hi-cryptocurrency-vs-quantum-computing-a-deep-dive-into-the-future-of-cryptocurrencies.jpg\" /></p><p>AIP-137 proposes a hash-based signature scheme allowing users to opt into quantum-safe account authentication while retaining their existing wallet addresses.</p>",
+    "link": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Mon, 21 Dec 2026 13:51:00 +0000",
     "source": "Cointelegraph.com News"
   }
 ]
