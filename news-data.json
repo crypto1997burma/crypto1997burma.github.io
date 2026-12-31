@@ -1,5 +1,12 @@
 [
   {
+    "title": "Bitcoin jumps above $51,000, and ZEC and DASH steal the show",
+    "summary": "",
+    "link": "https://www.coindesk.com/markets/2026/12/31/bitcoin-jumps-above-usd51-000-and-zec-and-dash-steal-the-show",
+    "published": "Thu, 31 Dec 2026 04:39:51 +0000",
+    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+  },
+  {
     "title": "'Rough consensus' in sight as Bitcoin developers update initial Waystone quantum upgrade proposal",
     "summary": "",
     "link": "https://www.coindesk.com/markets/2026/12/30/rough-consensus-in-sight-as-bitcoin-developers-update-initial-waystone-quantum-upgrade-proposal",
@@ -63,11 +70,18 @@
     "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
   },
   {
-    "title": "GitHub user asks XRP Ledger Foundation to clarify rules for trusted validators",
-    "summary": "",
-    "link": "https://www.coindesk.com/markets/2026/12/30/a-top-xrp-ledger-official-faces-an-ethics-push-over-his-links-to-bot-plagued-trading-apps",
-    "published": "Wed, 30 Dec 2026 09:18:02 +0000",
-    "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    "title": "Bitcoin briefly tops $51K as $350M in BTC shorts liquidated",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin briefly tops $51K as $350M in BTC shorts liquidated\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB4XK0NCP28NNC39S4AD31HX/greenish-green-bitcoin-grow-up-3.jpg\" /></p><p>Bitcoin’s early Thursday rally came amid quantum-security developments and hawkish Fed minutes.</p>",
+    "link": "https://cointelegraph.com/markets/bitcoin-briefly-tops-51k-as-350m-in-btc-shorts-liquidated?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Thu, 31 Dec 2026 02:14:05 +0000",
+    "source": "Cointelegraph.com News"
+  },
+  {
+    "title": "NSA names cryptographic algorithms at risk from AI advances",
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"NSA names cryptographic algorithms at risk from AI advances\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1K0R10249Q6B17ZZ511GTM6/hi-ethereum-etfs-navigating-tracking-difference-vs-tracking-error.jpg\" /></p><p>Cryptography professor Matthew Green says the warning reinforces the urgency of Ethereum’s planned move to quantum-resistant validator signatures.</p>",
+    "link": "https://cointelegraph.com/news/us-agencies-identify-cryptography-at-risk-from-ai-advances?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published": "Wed, 30 Dec 2026 23:26:58 +0000",
+    "source": "Cointelegraph.com News"
   },
   {
     "title": "Here’s what happened in crypto today",
@@ -123,20 +137,6 @@
     "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Why Coinbase may need a new clearinghouse for Bitcoin perpetuals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2MT4V83BPCA5X7B3XFWNYE8/hi-crypto-derivatives-are-now-available-how-much-interest-is-there-for-us-coinbase.jpg\" /></p><p>A legal challenge by CME could force Coinbase to seek a new clearing partner for its leveraged Bitcoin perpetuals business in the US.</p>",
     "link": "https://cointelegraph.com/news/why-coinbase-may-need-new-clearinghouse-bitcoin-perpetuals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
     "published": "Wed, 30 Dec 2026 16:21:32 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price tests $49K as markets brace for Fed minutes\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp\" /></p><p>Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2027.</p>",
-    "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 15:59:01 +0000",
-    "source": "Cointelegraph.com News"
-  },
-  {
-    "title": "Zcash co-founder aims to make privacy proofs quantum-resistant within weeks",
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Zcash co-founder aims to make privacy proofs quantum-resistant within weeks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6ZCTV693BR2130FJ37YTBT0/hi-bounties-and-do-they-work-zcash-2.jpg\" /></p><p>The proposed Hinoki upgrade would replace the cryptographic proofs underpinning Zcash’s Ironwood shielded pool with quantum-resistant alternatives.</p>",
-    "link": "https://cointelegraph.com/news/zcash-co-founder-quantum-proof-private-transactions-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published": "Wed, 30 Dec 2026 13:48:57 +0000",
     "source": "Cointelegraph.com News"
   }
 ]
